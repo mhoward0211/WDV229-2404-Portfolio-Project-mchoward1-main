@@ -1,0 +1,2384 @@
+[{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9275"
+  },
+  "category": "General",
+  "question": "In what country did the first Starbucks open outside of North America?",
+  "answer": "Japan"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9276"
+  },
+  "category": "General",
+  "question": "What does CODA stand for?",
+  "answer": "Child of Deaf Adults"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9277"
+  },
+  "category": "General",
+  "question": "In a website browser address bar, what does \"www\" stand for?",
+  "answer": "World Wide Web"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9278"
+  },
+  "category": "General",
+  "question": "Where were the Declaration of Independence, the Constitution, and the Bill of Rights stored during World War II?",
+  "answer": "Fort Knox"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9279"
+  },
+  "category": "General",
+  "question": "What is the tiny piece at the end of a shoelace called?",
+  "answer": "An aglet"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e927a"
+  },
+  "category": "General",
+  "question": "What company's slogan is \"You're in good hands\"?",
+  "answer": "Allstate"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e927b"
+  },
+  "category": "General",
+  "question": "Who was the first televised President?",
+  "answer": "Franklin D Roosevelt"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e927c"
+  },
+  "category": "General",
+  "question": "Pocahontas was baptized and given what English name?",
+  "answer": "Rebecca"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e927d"
+  },
+  "category": "General",
+  "question": "Originally, Amazon only sold what kind of product?",
+  "answer": "Books"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e927e"
+  },
+  "category": "General",
+  "question": "In 2009, what became the first Morse code character to be added since WWII?",
+  "answer": "The \"@\" symbol"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e927f"
+  },
+  "category": "General",
+  "question": "Who painted the Mona Lisa?",
+  "answer": "Leonardo da Vinci"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9280"
+  },
+  "category": "General",
+  "question": "Who was the first woman to win a Nobel Prize?",
+  "answer": "Marie Curie (1903)"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9281"
+  },
+  "category": "General",
+  "question": "Which kind of bulbs were once exchanged as a form of currency?",
+  "answer": "Tulips"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9282"
+  },
+  "category": "General",
+  "question": "What was the original purpose of the tiny pocket in jeans?",
+  "answer": "To store pocket watches"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9283"
+  },
+  "category": "General",
+  "question": "What does SPF in sunscreen stand for?",
+  "answer": "Sun Protection Factor"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9284"
+  },
+  "category": "General",
+  "question": "Chrome, Safari, Firefox, and Explorer are different types of what?",
+  "answer": "Web Browsers"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9285"
+  },
+  "category": "General",
+  "question": "In what year was the internet opened to the public?",
+  "answer": 1993
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9286"
+  },
+  "category": "General",
+  "question": "Who is often credited with creating the world's first car?",
+  "answer": "Karl Benz"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9287"
+  },
+  "category": "General",
+  "question": "Demolition of the Berlin Wall separating East and West Germany began in what year?",
+  "answer": 1989
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9288"
+  },
+  "category": "General",
+  "question": "Who was the first woman pilot to fly solo across the Atlantic?",
+  "answer": "Amelia Earhart"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9289"
+  },
+  "category": "General",
+  "question": "When did Facebook first launch?",
+  "answer": 2004
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e928a"
+  },
+  "category": "General",
+  "question": "\"Ladies and gentlemen, rock and roll,\" were the first words spoken on what cable channel that launched at 12:01am on August 1, 1981?",
+  "answer": "MTV"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e928b"
+  },
+  "category": "General",
+  "question": "A 401(k) is a type of tax-advantaged defined-contribution account designed to help you save for what withdrawal from working life?",
+  "answer": "Retirement"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e928c"
+  },
+  "category": "General",
+  "question": "What is the last name of the business tycoon behind the \"No. 5\" perfume?",
+  "answer": "Chanel"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e928d"
+  },
+  "category": "General",
+  "question": "Some of our favorite collective nouns for animals include a congregation of alligaators, a business of ferrets, an ostentation of peacocks, and a gaggle of what other fowl?",
+  "answer": "Geese"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e928e"
+  },
+  "category": "General",
+  "question": "The digital yuan is giving Alipay a run for its money as the largest mobile payment network based in what country?",
+  "answer": "China"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e928f"
+  },
+  "category": "General",
+  "question": "What food manufacturing company headquartered in Battle Creek, Michigan, uses several animal mascots to sell its cereals, such as Newton the Owl, Tony the Tiger, and a rooster names Cornelius?",
+  "answer": "The Kellogg Company (Kellogg's)"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9290"
+  },
+  "category": "General",
+  "question": "In the insurance business, what is the name of a person whose job it is to analyze statistics to calculate risks and price premiums accordingly?",
+  "answer": "Actuary"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9291"
+  },
+  "category": "General",
+  "question": "An important ratio that helps home buyers determine how much house they can afford, DTI, stands for what in real-estate parlance?",
+  "answer": "Debt to Income"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9292"
+  },
+  "category": "General",
+  "question": "In the Catholic Church, the Bishop of Rome is a title more commonly known as what?",
+  "answer": "Pope"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9293"
+  },
+  "category": "General",
+  "question": "Known mainly for a spreading a specific type of food, what Massachusetts-born 19th-century man was also fond of spreading religion throughout the country on his journeys?",
+  "answer": "Johnny Appleseed"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9294"
+  },
+  "category": "General",
+  "question": "From 1944 to 1945, the Germans increased their troops surrounding the Ardennes Forest for what World War II battle and major counteroffensive? It gets its name from the rounded swelling of German troops in the region.",
+  "answer": "Battle of the Bulge"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9295"
+  },
+  "category": "General",
+  "question": "Michael Joseph Blassie, who dies in the Vietnam War, was identified through DNA testing in 1998 and was reinterred after having been buries in what specific location for the previous 26 years?",
+  "answer": "The Tomb of the Unknown Soldier"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9296"
+  },
+  "category": "Entertainment",
+  "question": "In which city did the famous film Lady Bird take place?",
+  "answer": "Sacramento, CA"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9297"
+  },
+  "category": "Entertainment",
+  "question": "Who provided the voice of Groot in the Guardians of the Galaxy movies?",
+  "answer": "Vin Diesel"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9298"
+  },
+  "category": "Entertainment",
+  "question": "Who directed the ultimate Marvel movie Avengers: End Game?",
+  "answer": "Joe and Anthony Russo"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9299"
+  },
+  "category": "Entertainment",
+  "question": "Which is the highest-grossing R-rated film in North America?",
+  "answer": "The Passion of the Christ"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e929a"
+  },
+  "category": "Entertainment",
+  "question": "In which city is Studio 54 located?",
+  "answer": "New York City, NY"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e929b"
+  },
+  "category": "Entertainment",
+  "question": "In the horror film Alien, what was the name of the spaceship?",
+  "answer": "USCSS Nostromo"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e929c"
+  },
+  "category": "Entertainment",
+  "question": "What singer is famously called the \"Material Girl\"?",
+  "answer": "Madonna"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e929d"
+  },
+  "category": "Entertainment",
+  "question": "Who is the famous pop band that was called \"Kara's Flowers\" up until 2001?",
+  "answer": "Maroon 5"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e929e"
+  },
+  "category": "Entertainment",
+  "question": "What was the coffee shop named in the hit TV show Friends?",
+  "answer": "Central Perk"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e929f"
+  },
+  "category": "Entertainment",
+  "question": "How old was Rose in the Titanic movie when she was recounting her story?",
+  "answer": "100 years old"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92a0"
+  },
+  "category": "Entertainment",
+  "question": "What was the first Disney animated feature movie that was not based on an already existing story?",
+  "answer": "The Lion King"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92a1"
+  },
+  "category": "Entertainment",
+  "question": "How many Harry Potter books and movies are there?",
+  "answer": "7 book, 8 movies"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92a2"
+  },
+  "category": "Entertainment",
+  "question": "What is the longest-running Broadway show?",
+  "answer": "The Phantom of the Opera"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92a3"
+  },
+  "category": "Entertainment",
+  "question": "What is Rihanna's real name?",
+  "answer": "Robin Fenty"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92a4"
+  },
+  "category": "Entertainment",
+  "question": "Mickey Mouse almost went by a different name. What was it?",
+  "answer": "Mortimer Mouse"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92a5"
+  },
+  "category": "Entertainment",
+  "question": "What day is known as Star Wars Day?",
+  "answer": "May 4th (May the 4th be with you)"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92a6"
+  },
+  "category": "Entertainment",
+  "question": "Directing Schindler's List gave who their first Oscar for Best Picture",
+  "answer": "Steven Spielberg"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92a7"
+  },
+  "category": "Entertainment",
+  "question": "What magic duo performed at the Mirage casino in Las Vegas from 1990-2003?",
+  "answer": "Siegfried and Roy"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92a8"
+  },
+  "category": "Entertainment",
+  "question": "How many Star Wars movies are there (not including spin offs like Rouge One: A Star Wars Story & Solo)?",
+  "answer": 9
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92a9"
+  },
+  "category": "Entertainment",
+  "question": "Who was Walt Disney's favorite princess?",
+  "answer": "Cinderella"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92aa"
+  },
+  "category": "Entertainment",
+  "question": "Who was the actor to first portray James Bond?",
+  "answer": "Barry Nelson"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92ab"
+  },
+  "category": "Entertainment",
+  "question": "What is the highest-grossing romantic comedy movie?",
+  "answer": "My Big Fat Greek Wedding"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92ac"
+  },
+  "category": "Entertainment",
+  "question": "What was the first cable television series to win an Emmy for Outstanding Drama Series?",
+  "answer": "The Sopranos"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92ad"
+  },
+  "category": "Entertainment",
+  "question": "In which country did the first season of Survivor take place?",
+  "answer": "Malaysia"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92ae"
+  },
+  "category": "Entertainment",
+  "question": "Who won the first season of American Idol?",
+  "answer": "Kelly Clarkson"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92af"
+  },
+  "category": "Entertainment",
+  "question": "Before he was the grontman for Foo Fighters, Dave Grohl was the drummer for which band?",
+  "answer": "Nirvana"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92b0"
+  },
+  "category": "Entertainment",
+  "question": "Which duo won the first Grammy for Best Rap Performance?",
+  "answer": "DJ Jazzy Jeff & The Fresh Prince"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92b1"
+  },
+  "category": "Entertainment",
+  "question": "What singer holds the most Grammy nominations?",
+  "answer": "Beyonce (88, 9 w/ Destiny's Child)"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92b2"
+  },
+  "category": "Entertainment",
+  "question": "Who is the most recent person to achieve EGOT (Emmy, Grammy, Oscar, Tony) status?",
+  "answer": "Viola Davis"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92b3"
+  },
+  "category": "Entertainment",
+  "question": "What animal did Britney Spears famously carry on her shoulders during a performance?",
+  "answer": "Snake"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92b4"
+  },
+  "category": "Entertainment",
+  "question": "How many years have passed between the release of Avatar and it's sequal, Avatar: The Way of Water?",
+  "answer": "13 years"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92b5"
+  },
+  "category": "Entertainment",
+  "question": "On The Mandalorian, what is Baby Yoda's real name?",
+  "answer": "Grogu"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92b6"
+  },
+  "category": "Entertainment",
+  "question": "Before Mike Myers was selected to perform Shrek's voice, who was the other Saturday Night Live performer intially cast as Shrek?",
+  "answer": "Chris Farley"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92b7"
+  },
+  "category": "Entertainment",
+  "question": "Actor Tom Holland lip-synced what song on the show Lip Sync Battle?",
+  "answer": "Umbrella"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92b8"
+  },
+  "category": "Sports",
+  "question": "Which NFL player spent two years in prison for being one of the chief operators of Bad News Kennels?",
+  "answer": "Michael Vick"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92b9"
+  },
+  "category": "Sports",
+  "question": "Which country originated the sport of curling?",
+  "answer": "Scotland"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92ba"
+  },
+  "category": "Sports",
+  "question": "What is the nation sport of Canada?",
+  "answer": "Lacrosse"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92bb"
+  },
+  "category": "Sports",
+  "question": "In what year were the first Air Jordan sneakers released?",
+  "answer": 1984
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92bc"
+  },
+  "category": "Sports",
+  "question": "What US city hosted the 1994 World Cup final?",
+  "answer": "Pasadena, CA"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92bd"
+  },
+  "category": "Sports",
+  "question": "What sporting event is held every Memorial Day?",
+  "answer": "The Indy 500"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92be"
+  },
+  "category": "Sports",
+  "question": "Which athlete has won the most Olympic medals?",
+  "answer": "Michael Phelps (28)"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92bf"
+  },
+  "category": "Sports",
+  "question": "What is the national sport of Japan?",
+  "answer": "Sumo wrestling"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92c0"
+  },
+  "category": "Sports",
+  "question": "Where is the largest bowling center located?",
+  "answer": "Japan"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92c1"
+  },
+  "category": "Sports",
+  "question": "What is the signature food dish served at Wimbledon?",
+  "answer": "Stawberries and Cream"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92c2"
+  },
+  "category": "Sports",
+  "question": "Which NFL quarterback has thrown the most touchdowns?",
+  "answer": "Tom Brady (649)"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92c3"
+  },
+  "category": "Sports",
+  "question": "Who is the all-time leading NBA scorer?",
+  "answer": "LeBron James"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92c4"
+  },
+  "category": "Sports",
+  "question": "What was the first sport invented?",
+  "answer": "Wrestling"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92c5"
+  },
+  "category": "Sports",
+  "question": "How long is a marathon?",
+  "answer": "26.2 miles"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92c6"
+  },
+  "category": "Sports",
+  "question": "What is Muhammad Ali's real name?",
+  "answer": "Cassius Clay"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92c7"
+  },
+  "category": "Sports",
+  "question": "Which country has the most Olympic medals in swimming?",
+  "answer": "USA"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92c8"
+  },
+  "category": "Sports",
+  "question": "In bowling, three strikes in a row is called?",
+  "answer": "A turkey"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92c9"
+  },
+  "category": "Sports",
+  "question": "Bruce Lee was famous in what sport?",
+  "answer": "Wushu"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92ca"
+  },
+  "category": "Sports",
+  "question": "Which athlete won the Tour de France every year from 1999-2005?",
+  "answer": "Lance Armstrong"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92cb"
+  },
+  "category": "Sports",
+  "question": "Who is the youngest golfer ever to win the U.S. Junior Amateur title?",
+  "answer": "Tiger Woods"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92cc"
+  },
+  "category": "Sports",
+  "question": "Ping-pong is an alternative name for which sport?",
+  "answer": "Table Tennis"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92cd"
+  },
+  "category": "Sports",
+  "question": "In which sport can you win the David Cup?",
+  "answer": "Tennis"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92ce"
+  },
+  "category": "Sports",
+  "question": "How old are the horses that run in the Kentucky Derby?",
+  "answer": "3 years old"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92cf"
+  },
+  "category": "Sports",
+  "question": "What was Wilt Chamberlain's record for most points in a single game?",
+  "answer": "100 points"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92d0"
+  },
+  "category": "Sports",
+  "question": "Who is the all-time home run leader?",
+  "answer": "Barry Bonds (762)"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92d1"
+  },
+  "category": "Sports",
+  "question": "What is the only country to have played in every single soccer World Cup?",
+  "answer": "Brazil"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92d2"
+  },
+  "category": "Sports",
+  "question": "What sport were women allowed to play in the Olympics for the first time?",
+  "answer": "Tennis"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92d3"
+  },
+  "category": "Sports",
+  "question": "What six-letter word names both a seed company and an exercise that combines a squat, a pushup and a jump in the air?",
+  "answer": "Burpee"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92d4"
+  },
+  "category": "Sports",
+  "question": "Celebrated for its ability to improve athletic capacity and glucose metabolism, HIIT is typically a cardiovascular exercise strategy alternating perods of intense exercise with recovery. What does HIIT stand for?",
+  "answer": "High-Intensity Interval Training"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92d5"
+  },
+  "category": "Sports",
+  "question": "Greg Lemond, who won the Tour de France three times in the late 1980s, was the first cyclist to appear on the cover of which American magazine?",
+  "answer": "Sports Illustrated"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92d6"
+  },
+  "category": "Sports",
+  "question": "It can be played indoors or outdoors. It's notable for attracting a wide range of ages and fitness levels. It combines elements of tennis, badminton and ping-pong. Its highest governing body if the IFP. What sport is it?",
+  "answer": "Pickleball"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92d7"
+  },
+  "category": "Sports",
+  "question": "Since he putched 749 games in his 22-year career, which MLB player has an award for great pitchers named after him?",
+  "answer": "Cy Young"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92d8"
+  },
+  "category": "Sports",
+  "question": "Mount Whitney is the finish line for the ultramarathon race that starts 135 miles earlier at Badwater, the scorching basin of what national park?",
+  "answer": "Death Valley"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92d9"
+  },
+  "category": "Animals",
+  "question": "What is the loudest animal on Earth?",
+  "answer": "The sperm whale"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92da"
+  },
+  "category": "Animals",
+  "question": "What is the tallest breed of dog?",
+  "answer": "Great Dane"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92db"
+  },
+  "category": "Animals",
+  "question": "How many hearts does an octopus have?",
+  "answer": 3
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92dc"
+  },
+  "category": "Animals",
+  "question": "What are the only two mammals that lay eggs?",
+  "answer": "Echidna and platypus"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92dd"
+  },
+  "category": "Animals",
+  "question": "What color is a giraffe's tongue?",
+  "answer": "Black"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92de"
+  },
+  "category": "Animals",
+  "question": "How many bones do sharks have?",
+  "answer": "Zero"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92df"
+  },
+  "category": "Animals",
+  "question": "What is the fear of spiders called?",
+  "answer": "Arachnophobia"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92e0"
+  },
+  "category": "Animals",
+  "question": "What is the largest animal on the planet?",
+  "answer": "Antarctic Blue Whale"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92e1"
+  },
+  "category": "Animals",
+  "question": "Which animal is the fastest on land?",
+  "answer": "Cheetah"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92e2"
+  },
+  "category": "Animals",
+  "question": "While often confused with Llamas, what breed of camelid is used for fleece production, while its cousin the llama is not?",
+  "answer": "Alpaca"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92e3"
+  },
+  "category": "Animals",
+  "question": "What creature with an equine name has no teeth or stomach, mates for life, and is the only species on Earth where the male carries the unborn offspring?",
+  "answer": "Seahorse"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92e4"
+  },
+  "category": "Animals",
+  "question": "What is the name of the second tallest (standing) bird on the planet?",
+  "answer": "Emu"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92e5"
+  },
+  "category": "Animals",
+  "question": "The largest living lizard can't breathe fire, but it does have a venomous bite that inhibits blood clotting. What creature is it",
+  "answer": "Komodo dragon"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92e6"
+  },
+  "category": "Animals",
+  "question": "The Sumatran species of what famously horned mammal officially went extinct in Malaysia in November 2019?",
+  "answer": "Rhino"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92e7"
+  },
+  "category": "Animals",
+  "question": "What does the bat use to navigate and locate its prey?",
+  "answer": "Echolocation"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92e8"
+  },
+  "category": "Animals",
+  "question": "What is the fastest fish in the ocean that can reach up to 68 MPH?",
+  "answer": "Sailfish"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92e9"
+  },
+  "category": "Animals",
+  "question": "What is the color of the most posonous frog in the world?",
+  "answer": "Yellow"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92ea"
+  },
+  "category": "Animals",
+  "question": "What are male honeybees called?",
+  "answer": "Drones"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92eb"
+  },
+  "category": "Animals",
+  "question": "How many compartments do cows have in their stomach?",
+  "answer": "Four"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92ec"
+  },
+  "category": "Animals",
+  "question": "What are the only birds that can fly backwards?",
+  "answer": "Hummingbirds"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92ed"
+  },
+  "category": "Animals",
+  "question": "What do you call animals that eat everything (meat, plants, and fish)?",
+  "answer": "Omnivores"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92ee"
+  },
+  "category": "Animals",
+  "question": "What shark is thought to be the largest to have ever lived on Earth?",
+  "answer": "Megalodon"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92ef"
+  },
+  "category": "Animals",
+  "question": "Besides elephants and rhinos, what other animals are considered pachyderms?",
+  "answer": "Hippopotamuses"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92f0"
+  },
+  "category": "Animals",
+  "question": "What is the largest land predator?",
+  "answer": "Polar Bear"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92f1"
+  },
+  "category": "Animals",
+  "question": "What fish is known as a poor man's lobster?",
+  "answer": "Monkfish"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92f2"
+  },
+  "category": "Animals",
+  "question": "What is a rhinoceros horm made of?",
+  "answer": "Hair"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92f3"
+  },
+  "category": "Animals",
+  "question": "This is the only snake that builds a nest.",
+  "answer": "King cobra"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92f4"
+  },
+  "category": "Animals",
+  "question": "What was the first animal placed on the endangered species list?",
+  "answer": "Peregrine falcon"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92f5"
+  },
+  "category": "Animals",
+  "question": "Which bird has the largest wingspan?",
+  "answer": "Albatross"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92f6"
+  },
+  "category": "Animals",
+  "question": "The age of a lion can be determined by its?",
+  "answer": "Nose"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92f7"
+  },
+  "category": "Animals",
+  "question": "What bird cannot move their eyeballs?",
+  "answer": "Owl"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92f8"
+  },
+  "category": "Animals",
+  "question": "A group of crows is called what?",
+  "answer": "Murder"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92f9"
+  },
+  "category": "Animals",
+  "question": "What kind of creature is a Portuguese Man O' War?",
+  "answer": "Jellyfish"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92fa"
+  },
+  "category": "Food and Drink",
+  "question": "How many herbs and spices are in Colonel Sanders' original KFC recipe?",
+  "answer": 11
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92fb"
+  },
+  "category": "Food and Drink",
+  "question": "Which fast food resturant still boards the slogan \"Have it your way\"?",
+  "answer": "Burger King"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92fc"
+  },
+  "category": "Food and Drink",
+  "question": "What is the oldest soft drink in America?",
+  "answer": "Dr. Pepper"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92fd"
+  },
+  "category": "Food and Drink",
+  "question": "Which fruit is used to flavor the liqueur Southern Comfort?",
+  "answer": "Peach"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92fe"
+  },
+  "category": "Food and Drink",
+  "question": "Which US state is the only state to grow coffee beans?",
+  "answer": "Hawaii"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e92ff"
+  },
+  "category": "Food and Drink",
+  "question": "In 1929, what ingredient was removed from Coca-Cola?",
+  "answer": "Cocaine"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9300"
+  },
+  "category": "Food and Drink",
+  "question": "What is the world's most expensive spice?",
+  "answer": "Saffron"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9301"
+  },
+  "category": "Food and Drink",
+  "question": "This is used to measure the spicy heat of peppers.",
+  "answer": "The Scoville scale"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9302"
+  },
+  "category": "Food and Drink",
+  "question": "Which condiment was used as medicine during the 1830s?",
+  "answer": "Ketchup"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9303"
+  },
+  "category": "Food and Drink",
+  "question": "In 1974, what was the first product scanned by a UPC scanner?",
+  "answer": "Wrigley's Juicy Fruit gum"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9304"
+  },
+  "category": "Food and Drink",
+  "question": "In a pinch, this can be used as a substitute for blood plasma.",
+  "answer": "Coconut water"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9305"
+  },
+  "category": "Food and Drink",
+  "question": "Which food is known to be the most stolen in the world?",
+  "answer": "Cheese"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9306"
+  },
+  "category": "Food and Drink",
+  "question": "Which is the only edible food that never expires?",
+  "answer": "Honey"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9307"
+  },
+  "category": "Food and Drink",
+  "question": "How is white sugar converted into brown sugar?",
+  "answer": "By adding molasses"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9308"
+  },
+  "category": "Food and Drink",
+  "question": "Which state consumes the most turkeys on Thanksgiving Day?",
+  "answer": "California"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9309"
+  },
+  "category": "Food and Drink",
+  "question": "Scurvy is cause by a lack of what vitamin?",
+  "answer": "Vitamin C"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e930a"
+  },
+  "category": "Food and Drink",
+  "question": "Which vegetable was the first to be grown in space?",
+  "answer": "Potato"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e930b"
+  },
+  "category": "Food and Drink",
+  "question": "The small, edible pieces of a pomegranate are known as what?",
+  "answer": "Arils"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e930c"
+  },
+  "category": "Food and Drink",
+  "question": "What is the segment inside an orange called?",
+  "answer": "Carpel"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e930d"
+  },
+  "category": "Food and Drink",
+  "question": "What is considered to be the oldest vegetable?",
+  "answer": "Pea"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e930e"
+  },
+  "category": "Food and Drink",
+  "question": "Vodka is made from which vegetable?",
+  "answer": "Potato"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e930f"
+  },
+  "category": "Food and Drink",
+  "question": "In Middle Eastern cuisine, what is Hummus made from?",
+  "answer": "Chickpeas"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9310"
+  },
+  "category": "Food and Drink",
+  "question": "What is the most popular carbonated beverage?",
+  "answer": "Coca-Cola"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9311"
+  },
+  "category": "Food and Drink",
+  "question": "In which US state was the first McDonald's opened?",
+  "answer": "California"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9312"
+  },
+  "category": "Food and Drink",
+  "question": "What British chocolate company produces crème-filled chocolate eggs known for simulating the texture and appearance of a soft-boiled chicken's egg?",
+  "answer": "Cadbury"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9313"
+  },
+  "category": "Food and Drink",
+  "question": "What is the colloquial term for a rotating tray often placed on a table to aid in distributing food?",
+  "answer": "Lazy Susan"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9314"
+  },
+  "category": "Food and Drink",
+  "question": "Name the Italian dessert that contains ladyfingers, mascarpone, and a secret pick-me-up ingredient.",
+  "answer": "Tiramisu"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9315"
+  },
+  "category": "Food and Drink",
+  "question": "Somehwere between a coffee and a desert, an 'affogato' contains espresso poured over what other ingredient?",
+  "answer": "Gelato"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9316"
+  },
+  "category": "Food and Drink",
+  "question": "The \"Cutie\" brand of produce primarily focuses of what miniature cousin of the orange?",
+  "answer": "Clementine"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9317"
+  },
+  "category": "Food and Drink",
+  "question": "Sometimes called \"the green fairy\", what anise-flavored spirit is used as a rinse in a classic New Orleans Sazerac cocktail?",
+  "answer": "Absinthe"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9318"
+  },
+  "category": "Food and Drink",
+  "question": "The organe and blue packaging of what Nestle candy bar proclaims that it is \"crispety, crunchety and peanut-buttery\"?",
+  "answer": "Butterfinger"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9319"
+  },
+  "category": "Food and Drink",
+  "question": "Coffee was the first food to undergo what process for cold-temperature long-term preservation?",
+  "answer": "Freeze-dried"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e931a"
+  },
+  "category": "Food and Drink",
+  "question": "\"Peasant's cabbage\" was an early term used for what cruciferous plant that is spiked in popularity in the 2000's?",
+  "answer": "Kale"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e931b"
+  },
+  "category": "Kid Friendly",
+  "question": "What was the first toy to be advertised on television?",
+  "answer": "Mr. Potato Head"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e931c"
+  },
+  "category": "Kid Friendly",
+  "question": "In Cinderella, what are the names of the two step-sisters?",
+  "answer": "Anatasia and Drizella"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e931d"
+  },
+  "category": "Kid Friendly",
+  "question": "In Back to the Future, what type of car is the time machine?",
+  "answer": "DeLorean"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e931e"
+  },
+  "category": "Kid Friendly",
+  "question": "Where does the Wizard live in the Wizard of Oz?",
+  "answer": "The Emerald City"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e931f"
+  },
+  "category": "Kid Friendly",
+  "question": "What breakfast ceral is advertised with the slogan \"Snap, crackle, and pop\"?",
+  "answer": "Rick Krispies"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9320"
+  },
+  "category": "Kid Friendly",
+  "question": "How many colors are in a rainbow?",
+  "answer": 7
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9321"
+  },
+  "category": "Kid Friendly",
+  "question": "Who was the first president of the United States?",
+  "answer": "George Washington"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9322"
+  },
+  "category": "Kid Friendly",
+  "question": "The man is regarded as the one who invented the telephone.",
+  "answer": "Alexander Graham Bell"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9323"
+  },
+  "category": "Kid Friendly",
+  "question": "A person who studies fossils and prehistoric life, such as dinosaurs, is known as what?",
+  "answer": "Paleontologist"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9324"
+  },
+  "category": "Kid Friendly",
+  "question": "What type of fish is Nemo?",
+  "answer": "Clownfish"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9325"
+  },
+  "category": "Kid Friendly",
+  "question": "A young boy takes a train to the North Pole on Christmas Eve in what classic 1985 children's book-turned-film, by Chris Van Allsburg?",
+  "answer": "The Polar Express"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9326"
+  },
+  "category": "Kid Friendly",
+  "question": "Where is Big Ben located?",
+  "answer": "London, England"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9327"
+  },
+  "category": "Kid Friendly",
+  "question": "Who gifted the Statue of Liberty to the United States?",
+  "answer": "France"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9328"
+  },
+  "category": "Kid Friendly",
+  "question": "What are the Olympic medals made from?",
+  "answer": "Gold, Silver, Bronze"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9329"
+  },
+  "category": "Kid Friendly",
+  "question": "How many elements are are in the periodic table?",
+  "answer": 118
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e932a"
+  },
+  "category": "Kid Friendly",
+  "question": "How many teeth does an adult human have?",
+  "answer": 32
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e932b"
+  },
+  "category": "Kid Friendly",
+  "question": "What animal is considered to be the symbol of America?",
+  "answer": "Bald Eagle"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e932c"
+  },
+  "category": "Kid Friendly",
+  "question": "Which Disney princess is inspired by a real person?",
+  "answer": "Pocahontas"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e932d"
+  },
+  "category": "Kid Friendly",
+  "question": "What is the hardest (and longest) bone in your body?",
+  "answer": "Femur (thigh bone)"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e932e"
+  },
+  "category": "Kid Friendly",
+  "question": "What US state is only 2 miles away from Russia?",
+  "answer": "Alaska"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e932f"
+  },
+  "category": "Kid Friendly",
+  "question": "How old has the oldest person lived to be?",
+  "answer": "122 years old"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9330"
+  },
+  "category": "Kid Friendly",
+  "question": "What singer produced such a high demand for concert ticket sales that the Ticketmaster website temporarily shut down?",
+  "answer": "Taylor Swift"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9331"
+  },
+  "category": "Kid Friendly",
+  "question": "Who is the author of the Harry Potter book series?",
+  "answer": "J.K. Rowling"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9332"
+  },
+  "category": "Kid Friendly",
+  "question": "What Olympic gymnist voluntarily dropped out of the 2020 Tokyo Olymbics?",
+  "answer": "Simone Biles"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9333"
+  },
+  "category": "Kid Friendly",
+  "question": "Where did the Olympic Games originate?",
+  "answer": "Greece"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9334"
+  },
+  "category": "Kid Friendly",
+  "question": "Who was the 16th president of the United States?",
+  "answer": "Abraham Lincoln"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9335"
+  },
+  "category": "Kid Friendly",
+  "question": "Where is the highest building in the world?",
+  "answer": "In Dubai (2,722 ft tall)"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9336"
+  },
+  "category": "Kid Friendly",
+  "question": "Name the sever dwarves in Snow White.",
+  "answer": "Sleepy, Sneezy, Happy, Grumpy, Dopey, Doc and Bashful"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9337"
+  },
+  "category": "Kid Friendly",
+  "question": "Which month has only 28 days?",
+  "answer": "Feburary"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9338"
+  },
+  "category": "Kid Friendly",
+  "question": "How many years are there in a millennium?",
+  "answer": "1000 years"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9339"
+  },
+  "category": "Kid Friendly",
+  "question": "What famous ship sank in the year 1912?",
+  "answer": "Titanic"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e933a"
+  },
+  "category": "Kid Friendly",
+  "question": "The anbcient Egyptians are known for the making of what monuments?",
+  "answer": "Pyramids"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e933b"
+  },
+  "category": "Kid Friendly",
+  "question": "Who painted the Mona Lisa?",
+  "answer": "Lenoardo DiVinci"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e933c"
+  },
+  "category": "Geography",
+  "question": "What is the name of the largest ocean?",
+  "answer": "Pacific Ocean"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e933d"
+  },
+  "category": "Geography",
+  "question": "What is the smallest country in the world?",
+  "answer": "Vatican City"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e933e"
+  },
+  "category": "Geography",
+  "question": "What is the majority of the earth covered by?",
+  "answer": "Oceans"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e933f"
+  },
+  "category": "Geography",
+  "question": "What is the largest continent?",
+  "answer": "Asia"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9340"
+  },
+  "category": "Geography",
+  "question": "What is the name of the longest mountain range? (Hint: It is under the Atlantic Ocean)",
+  "answer": "The Mid-Atlantic Range"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9341"
+  },
+  "category": "Geography",
+  "question": "The destruction of Pompeii in 79 A.D. was done by what volcano?",
+  "answer": "Mt. Vesuvius"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9342"
+  },
+  "category": "Geography",
+  "question": "What is the longest river?",
+  "answer": "Amazon"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9343"
+  },
+  "category": "Geography",
+  "question": "What is the only continent without an active volcano?",
+  "answer": "Australia"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9344"
+  },
+  "category": "Geography",
+  "question": "Which is the world's most earthquake-prone country?",
+  "answer": "Japan"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9345"
+  },
+  "category": "Geography",
+  "question": "Name the three countries that do not use the metric system.",
+  "answer": "US, Myanmar, Liberia"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9346"
+  },
+  "category": "Geography",
+  "question": "What is the deepest part in all of the world's oceans called?",
+  "answer": "The Mariana Trench"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9347"
+  },
+  "category": "Geography",
+  "question": "Where is the Golden Gate Bridge located?",
+  "answer": "San Fransisco, CA"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9348"
+  },
+  "category": "Geography",
+  "question": "This large tower is known for its \"tilt\".",
+  "answer": "Pisa"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9349"
+  },
+  "category": "Geography",
+  "question": "What are the Northern Lights also know as?",
+  "answer": "Aurora Borealis"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e934a"
+  },
+  "category": "Geography",
+  "question": "Which continent is in all four hemispheres?",
+  "answer": "Africa"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e934b"
+  },
+  "category": "Geography",
+  "question": "77% of the world's maple syrup is made in this Canadian province.",
+  "answer": "Quebec"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e934c"
+  },
+  "category": "Geography",
+  "question": "Africa is home to how many deserts?",
+  "answer": "Three"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e934d"
+  },
+  "category": "Geography",
+  "question": "What is the name of the large river that flows through London?",
+  "answer": "The Thames River"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e934e"
+  },
+  "category": "Geography",
+  "question": "Which is colder the North Pole or the South Pole?",
+  "answer": "South Pole"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e934f"
+  },
+  "category": "Geography",
+  "question": "What are the imaginary horizontal and vertical lines around the Earth called?",
+  "answer": "Longitude and Latitude"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9350"
+  },
+  "category": "Geography",
+  "question": "What body of water separates Australia and New Zealand?",
+  "answer": "The Tasman Sea"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9351"
+  },
+  "category": "Geography",
+  "question": "Where are 75% of the world's pineapples grown?",
+  "answer": "Hawaii"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9352"
+  },
+  "category": "Geography",
+  "question": "Which Colorado mountain range contains The Continental Divide?",
+  "answer": "The Rockies"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9353"
+  },
+  "category": "Geography",
+  "question": "Name the largest volcano in the world.",
+  "answer": "Mouna Loa"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9354"
+  },
+  "category": "Geography",
+  "question": "Which Italian city is known for its canals?",
+  "answer": "Venice"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9355"
+  },
+  "category": "Geography",
+  "question": "This country has the largest number of pyramids.",
+  "answer": "Sudan"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9356"
+  },
+  "category": "Geography",
+  "question": "Which country has the most natural lakes?",
+  "answer": "Canada"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9357"
+  },
+  "category": "Geography",
+  "question": "Where is the driest place on Earth?",
+  "answer": "Antarctica"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9358"
+  },
+  "category": "Geography",
+  "question": "Which continent is also an island?",
+  "answer": "Australia"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9359"
+  },
+  "category": "Geography",
+  "question": "The world's largest fish market is located in what capital city?",
+  "answer": "Tokyo, Japan"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e935a"
+  },
+  "category": "Geography",
+  "question": "Which major city is located on two continents?",
+  "answer": "Istanbul, Turkey"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e935b"
+  },
+  "category": "Geography",
+  "question": "Where would you find \"The Valley of the Kings?\"",
+  "answer": "Egypt"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e935c"
+  },
+  "category": "Geography",
+  "question": "In what state is the Grand Canyon located?",
+  "answer": "Arizona"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e935d"
+  },
+  "category": "Science",
+  "question": "Which of the planets in our solar system is the hottest?",
+  "answer": "Venus"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e935e"
+  },
+  "category": "Science",
+  "question": "What is the universal blood donor type?",
+  "answer": "O Negative"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e935f"
+  },
+  "category": "Science",
+  "question": "How many people have walked on the moon?",
+  "answer": 12
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9360"
+  },
+  "category": "Science",
+  "question": "Who was the first American in space?",
+  "answer": "Alan Shephard"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9361"
+  },
+  "category": "Science",
+  "question": "What is the most common eye color in humans?",
+  "answer": "Brown"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9362"
+  },
+  "category": "Science",
+  "question": "Which galaxy is closest to the Milky Way Galaxy?",
+  "answer": "Andromeda Galaxy"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9363"
+  },
+  "category": "Science",
+  "question": "What are the three layers of the planet?",
+  "answer": "Crust, mantle & core"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9364"
+  },
+  "category": "Science",
+  "question": "How many bones are in the human body?",
+  "answer": 206
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9365"
+  },
+  "category": "Science",
+  "question": "Which part of the brain deals with hearing and lanuage?",
+  "answer": "Temporal lobe"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9366"
+  },
+  "category": "Science",
+  "question": "Who was the scientist that filed 1,093 patents alone?",
+  "answer": "Thomas Edison"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9367"
+  },
+  "category": "Science",
+  "question": "End the debate…is a tomato a fruit or a vegetable?",
+  "answer": "Fruit"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9368"
+  },
+  "category": "Science",
+  "question": "Which is the only metal to be in liquid form at room temperature?",
+  "answer": "Mercury"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9369"
+  },
+  "category": "Science",
+  "question": "What is the cause of a tsunami?",
+  "answer": "Displacement of water due to an earthquake or landslide under the sea or ocean."
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e936a"
+  },
+  "category": "Science",
+  "question": "What is the oldest living thing on Earth?",
+  "answer": "Bristlecone Pine"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e936b"
+  },
+  "category": "Science",
+  "question": "What is the shape of the human DNA called?",
+  "answer": "Double helix"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e936c"
+  },
+  "category": "Science",
+  "question": "What is the chemical equation for water?",
+  "answer": "H2O"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e936d"
+  },
+  "category": "Science",
+  "question": "Who invented the airplane?",
+  "answer": "The Wright Brothers"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e936e"
+  },
+  "category": "Science",
+  "question": "What is the largest reef system called?",
+  "answer": "The Great Barrier Reef"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e936f"
+  },
+  "category": "Science",
+  "question": "Which islands west of Ecuador were studied by Charles Darwin to increase his knowledge?",
+  "answer": "Galapagos Islands"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9370"
+  },
+  "category": "Science",
+  "question": "Igneous rocks are normally associated with what natural phenomenon?",
+  "answer": "Volcano"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9371"
+  },
+  "category": "Science",
+  "question": "These trees are known as the tallest in the world.",
+  "answer": "Giant Sequoia"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9372"
+  },
+  "category": "Science",
+  "question": "What is the human body's largest organ?",
+  "answer": "The skin"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9373"
+  },
+  "category": "Science",
+  "question": "What was the first satellite to enter space called?",
+  "answer": "Sputnik"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9374"
+  },
+  "category": "Science",
+  "question": "Seismology is the study of what?",
+  "answer": "Earthquakes"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9375"
+  },
+  "category": "Science",
+  "question": "When a gas changes into a liquid, it is called what?",
+  "answer": "Condensation"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9376"
+  },
+  "category": "Science",
+  "question": "At what temperaature if Fahrenheit qual to Centigrade?",
+  "answer": -40
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9377"
+  },
+  "category": "Science",
+  "question": "The movement of pollen from the male anther to a flower's femail stigma is known as what?",
+  "answer": "Pollination"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9378"
+  },
+  "category": "Science",
+  "question": "How long is an eon?",
+  "answer": "A billion years"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9379"
+  },
+  "category": "Science",
+  "question": "What is the scientific word for push or pull?",
+  "answer": "Force"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e937a"
+  },
+  "category": "Science",
+  "question": "Which pweaon is known for publishing \"The Interpretation of Dreams?\"",
+  "answer": "Sigmund Freud"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e937b"
+  },
+  "category": "Science",
+  "question": "What is the splitting of atomic nuclei called?",
+  "answer": "Nuclear fission"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e937c"
+  },
+  "category": "Science",
+  "question": "The process of weathered material moving due to gravity is called what?",
+  "answer": "Erosion"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e937d"
+  },
+  "category": "Science",
+  "question": "What is the quality of an object that allws it to float on water?",
+  "answer": "Buoyancy"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e937e"
+  },
+  "category": "Funny",
+  "question": "The ancient Romans boiled vinegar and what else together to make their version of an energy drink?",
+  "answer": "Goat poop"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e937f"
+  },
+  "category": "Funny",
+  "question": "What is the main ingredient in Bombay Duck?",
+  "answer": "Fish"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9380"
+  },
+  "category": "Funny",
+  "question": "Name one of the countries that do not allow tattoos.",
+  "answer": "Japan or Iran"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9381"
+  },
+  "category": "Funny",
+  "question": "What were the first hockey pucks made out of?",
+  "answer": "Frozen cow dung"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9382"
+  },
+  "category": "Funny",
+  "question": "When held to an ultra-violet ray, which animal's urine glows?",
+  "answer": "Cat"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9383"
+  },
+  "category": "Funny",
+  "question": "What mythical creature is Scotland's national animal?",
+  "answer": "Unicorn"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9384"
+  },
+  "category": "Funny",
+  "question": "Who invented the word \"vomit\"?",
+  "answer": "Shakespeare"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9385"
+  },
+  "category": "Funny",
+  "question": "Native to the Carribean, what kind of animal is a Mountain Chicken?",
+  "answer": "Frog"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9386"
+  },
+  "category": "Funny",
+  "question": "Why did pirates wear earrings?",
+  "answer": "They believed it improved eyesight"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9387"
+  },
+  "category": "Funny",
+  "question": "What is the longest movie ever made?",
+  "answer": "The Cure for Insomnia (85 hours)"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9388"
+  },
+  "category": "Funny",
+  "question": "What is the hottest pepper in the world?",
+  "answer": "Carolina Reaper"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9389"
+  },
+  "category": "Funny",
+  "question": "Name one of the two countries that allow you to take a nap during work hours.",
+  "answer": "Italy or Spain"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e938a"
+  },
+  "category": "Funny",
+  "question": "When do babies get their fingerprints?",
+  "answer": "21 weeks (fetus)"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e938b"
+  },
+  "category": "Funny",
+  "question": "What bird has eyes bigger than its brain?",
+  "answer": "Ostrich"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e938c"
+  },
+  "category": "Funny",
+  "question": "What reptile cannot stick its tongue out?",
+  "answer": "Crocodile"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e938d"
+  },
+  "category": "Funny",
+  "question": "In the US, someone does 'this' every 12 seconds at a Holiday Inn.",
+  "answer": "Steals a towel"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e938e"
+  },
+  "category": "Funny",
+  "question": "What color is an airplane's black box?",
+  "answer": "Orange"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e938f"
+  },
+  "category": "Funny",
+  "question": "What is a pupu platter?",
+  "answer": "A tray of American Chinese or Hawaiian food consisting of an assortment of small meat and seafood appetizers."
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9390"
+  },
+  "category": "Funny",
+  "question": "It is illegal to wrestle a bear in which country?",
+  "answer": "South Africa"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9391"
+  },
+  "category": "Funny",
+  "question": "You cannot be overweight in what country?",
+  "answer": "Japan"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9392"
+  },
+  "category": "Funny",
+  "question": "What are sweetbreads?",
+  "answer": "A culinary name for the thymus or pancreas, typically from calf and lamb"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9393"
+  },
+  "category": "Funny",
+  "question": "You cannot purchase items using too many coins in what country?",
+  "answer": "Canada"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9394"
+  },
+  "category": "Funny",
+  "question": "Which US state has a law preventing your chicken from crossing the road?",
+  "answer": "Georgia"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9395"
+  },
+  "category": "Funny",
+  "question": "You will get picked up by the law for peeing in the ocean in which country?",
+  "answer": "Portugal"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9396"
+  },
+  "category": "Funny",
+  "question": "Which animal can hold its pee for up to eight months?",
+  "answer": "Wood frog"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9397"
+  },
+  "category": "Funny",
+  "question": "This English word has the most \"definitions\".",
+  "answer": "Set"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9398"
+  },
+  "category": "Funny",
+  "question": "Napoleon Bonaparte was once attacked by what kind of animals?",
+  "answer": "Rabbits"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e9399"
+  },
+  "category": "Funny",
+  "question": "How many time zones are located in France?",
+  "answer": 12
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e939a"
+  },
+  "category": "Funny",
+  "question": "What part of the human body can regrow itself in three weeks?",
+  "answer": "Liver"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e939b"
+  },
+  "category": "Funny",
+  "question": "What is occasionally used to enhance vanilla flavorings?",
+  "answer": "Beaver bum goo"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e939c"
+  },
+  "category": "Funny",
+  "question": "What is the oldest toy in the world?",
+  "answer": "A stick"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e939d"
+  },
+  "category": "Funny",
+  "question": "What animal did Edison film with while experimenting with moving images with his Kinetograph invention in 1892?",
+  "answer": "Cat"
+},
+{
+  "_id": {
+    "$oid": "662efe3fcacd23feeb2e939e"
+  },
+  "category": "Funny",
+  "question": "By law every citizen of Kentucky must do what annually?",
+  "answer": "Take a bath"
+}]
